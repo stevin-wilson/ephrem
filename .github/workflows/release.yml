@@ -14,7 +14,7 @@ jobs:
       - env:
           GITHUB_TOKEN: ${{ secrets.ACCESS_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-        uses: JoshuaKGoldberg/release-it-action@77373cfc2535e21149518381cb09e1c04c6068fe # v0.2.2
+        uses: JoshuaKGoldberg/release-it-action@2b8c7a2c78b1c1524720061bf2f6b389d4f362ee # v0.6.8
 
 name: Release
 
